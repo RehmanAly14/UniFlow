@@ -130,5 +130,5 @@ UniFlow is a university academic management platform with a React Native Expo fr
 
 ## Contact
 
-This README was generated from the UniFlow project source structure. Update it with project-specific details as needed.
+This README was generated from the UniFlow project source structure.
 
